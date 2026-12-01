@@ -59,6 +59,7 @@ Visually express any specific needs of a system and disseminate that information
 Create detailed charts that…
 
 
+<img width="757" height="771" alt="image" src="https://github.com/user-attachments/assets/e06c9588-413e-4e30-8eb5-a57a7d0d3fd9" />
 
 
 
@@ -68,6 +69,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="792" height="477" alt="image" src="https://github.com/user-attachments/assets/cf67237e-e3ef-4201-91ca-edde8d09dd15" />
 
 
 
@@ -82,6 +84,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="930" height="527" alt="image" src="https://github.com/user-attachments/assets/270511a9-4125-4e74-a130-bd0439c44824" />
 
 
 
